@@ -1,0 +1,11 @@
+# Análisis numérico
+
+> Calcular con números de máquina y saber cuánto se equivoca el resultado: errores y punto flotante, raíces de ecuaciones, interpolación y aproximación, derivación e integración numéricas, diferencias finitas, sistemas lineales y problemas de valor inicial.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-analisis-numerico/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-analisis-numerico/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-analisis-numerico/temario.md)
