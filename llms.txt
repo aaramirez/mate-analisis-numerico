@@ -9,3 +9,32 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-analisis-numerico/temario.md)
+
+## Parte 1 · El error
+
+- [01. Teoría de errores](https://aaramirez.github.io/mate-analisis-numerico/01-teoria-de-errores.md)
+- [02. Punto flotante](https://aaramirez.github.io/mate-analisis-numerico/02-punto-flotante.md)
+- [03. Convergencia y aceleración](https://aaramirez.github.io/mate-analisis-numerico/03-convergencia-y-aceleracion.md)
+
+## Parte 2 · Ecuaciones no lineales
+
+- [04. Raíces de una variable](https://aaramirez.github.io/mate-analisis-numerico/04-raices-de-una-variable.md)
+- [05. Raíces de polinomios](https://aaramirez.github.io/mate-analisis-numerico/05-raices-de-polinomios.md)
+
+## Parte 3 · Interpolar y aproximar
+
+- [06. Interpolación polinómica](https://aaramirez.github.io/mate-analisis-numerico/06-interpolacion-polinomica.md)
+- [07. Hermite y splines](https://aaramirez.github.io/mate-analisis-numerico/07-hermite-y-splines.md)
+- [08. Mínimos cuadrados](https://aaramirez.github.io/mate-analisis-numerico/08-aproximacion-por-minimos-cuadrados.md)
+- [09. Chebyshev y Padé](https://aaramirez.github.io/mate-analisis-numerico/09-aproximacion-uniforme-y-racional.md)
+
+## Parte 4 · Derivar, integrar y sumar
+
+- [10. Derivación numérica](https://aaramirez.github.io/mate-analisis-numerico/10-derivacion-numerica.md)
+- [11. Integración numérica](https://aaramirez.github.io/mate-analisis-numerico/11-integracion-numerica.md)
+- [12. Diferencias finitas](https://aaramirez.github.io/mate-analisis-numerico/12-diferencias-finitas.md)
+
+## Parte 5 · Sistemas y evolución en el tiempo
+
+- [13. Sistemas lineales](https://aaramirez.github.io/mate-analisis-numerico/13-sistemas-lineales-numericos.md)
+- [14. Valor inicial](https://aaramirez.github.io/mate-analisis-numerico/14-problemas-de-valor-inicial.md)

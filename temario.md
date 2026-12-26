@@ -59,7 +59,7 @@ Cómo guarda la máquina los números reales, qué es el épsilon de máquina y 
 **Laboratorios**
 
 - La recta de los números de máquina: cambia la base, los dígitos de la mantisa y el rango del exponente y mira cómo se reparten y dónde quedan los huecos
-- Suma un millón de veces 0,1 en orden ascendente, descendente y con Kahan, y mira el error acumulado de cada forma
+- Suma un millón de términos (1/k, o 0,1 repetido) de menor a mayor, de mayor a menor y con Kahan, y mira el error acumulado de cada forma
 - Decodificador IEEE 754: escribe un número y mira sus 64 bits separados en signo, exponente y mantisa, con el número de máquina vecino a cada lado
 - El zoológico de los especiales: combina 0, −0, ∞ y NaN con las cuatro operaciones en una tabla, predice cada resultado y luego destápalo
 - Bajo cero: desliza x hacia el menor número normal y mira aparecer los subnormales, perder bits de mantisa uno a uno y caer al cero
@@ -182,7 +182,7 @@ Existencia y unicidad del polinomio interpolante, sus dos formas de escribirlo y
 
 **Prácticas**
 
-- Interpola en Python una tabla de Φ(x) con 5, 10 y 20 nodos usando `scipy.interpolate.BarycentricInterpolator` y grafica el error. Qué observar: con nodos equiespaciados el error crece en los bordes al subir el grado y con nodos de Chebyshev no.
+- Interpola en Python una tabla de Φ(x) en [−8, 8] con 5, 10 y 20 nodos usando `scipy.interpolate.BarycentricInterpolator` y grafica el error. Qué observar: con nodos equiespaciados el error crece en los bordes al subir el grado y con nodos de Chebyshev no.
 
 **La idea clave:** El error de interpolar depende de la función y de dónde se ponen los nodos: los nodos se pueden elegir.
 
@@ -289,7 +289,7 @@ Fórmulas de diferencias a partir de la interpolación y el equilibrio entre el 
 
 **Prácticas**
 
-- Deriva en Python Φ(x) en x = 1 con diferencias hacia adelante y centradas para h = 10⁻ᵏ, k = 1 a 15, y compara con la densidad normal. Qué observar: el h donde el error es mínimo y que coincide con la raíz del épsilon para una fórmula y su raíz cúbica para la otra.
+- Deriva en Python Φ(x) en x = 0,5 con diferencias hacia adelante y centradas para h = 10⁻ᵏ, k = 1 a 15, y compara con la densidad normal. Qué observar: el h donde el error es mínimo y que coincide con la raíz del épsilon para una fórmula y su raíz cúbica para la otra.
 
 **La idea clave:** En derivación numérica achicar el paso ayuda hasta que el redondeo toma el control.
 

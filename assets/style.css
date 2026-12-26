@@ -350,6 +350,20 @@ details.stage+details.stage{margin-top:-20px}
 /* :not(.katex svg): las fórmulas de los pies de figura dibujan la raíz con SVG propio de KaTeX */
 .fig svg:not(.katex svg){display:block;width:100%;height:auto;font-family:var(--f-display)}
 .fig figcaption{font-size:.9rem;color:var(--muted);line-height:1.45}
+/* En celular la figura ocupa todo el ancho de la tarjeta: la letra gana una cuarta parte */
+@media (max-width:640px){
+  section>.fig{--sangria:clamp(20px,4vw,36px);margin-inline:calc(-1*var(--sangria));border-inline:0;border-radius:0;padding:12px 0}
+  section>.fig>:not(.lienzo){margin-inline:var(--sangria)}
+}
+/* «Ampliar»: sale solo si la letra de la figura queda pequeña; abre la figura a pantalla completa y ahí sí se desliza */
+.fig .ampliar{justify-self:start;padding:9px 14px}
+.visor{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--card);color:var(--ink)}
+.visor[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.visor .barra{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px;border-bottom:1px solid var(--line)}
+.visor .barra button{min-width:44px;min-height:40px}
+.visor .barra .cerrar{margin-left:auto}
+.visor .fig{display:block;overflow:auto;border:0;border-radius:0;padding:12px;overscroll-behavior:contain}
+.visor .fig>svg:not(.katex svg){max-width:none;min-width:0 !important;margin:auto}
 .fig .falta{color:var(--muted);font-style:italic}
 .fig .t{fill:var(--ink);font-size:13px}
 .fig .t-b{font-weight:700}
@@ -445,6 +459,9 @@ section{grid-template-columns:minmax(0,1fr)}
 /* ---- Libros de matemática: fórmulas, enunciados, demostraciones, ejercicios y prompts ---- */
 .math-display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:6px 2px;margin:4px 0;text-align:center}
 .math-display .katex-display{margin:0}
+/* Fórmula que no cabe en el celular: lab.js le pone .partida y KaTeX la corta después de una relación o de una operación */
+.partida .katex-display>.katex{white-space:normal}
+.partida .katex-display>.katex>.katex-html>.base,.partida .katex-display>.katex>.katex-html>.newline{margin-block:.18em}
 .math-display.con-numero{display:flex;align-items:center;gap:10px;overflow:visible;padding:6px 0}
 .math-display.con-numero .formula{flex:1 1 0;width:0;min-width:0;overflow-x:auto;overflow-y:hidden}
 .math-display.con-numero .eq-num{flex:none;font:500 .92rem var(--f-mono);color:var(--muted)}
